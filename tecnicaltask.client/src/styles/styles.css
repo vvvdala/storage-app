@@ -1,0 +1,123 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+.layout{
+    display: flex;
+    height: 100vh;
+}
+
+.content {
+    overflow-y: scroll;
+    flex-grow: 1;
+}
+
+.filter-content {
+    width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #c8c8c8;
+    border-radius: 5px;
+}
+
+.text-filters input{
+    margin: 2px 2px;
+}
+
+.date-container {
+    margin-top: 5px;
+}
+
+.date-container label{
+    font-size: 16px;
+}
+
+.dates{
+    display:flex;
+    gap: 4px;
+}
+
+.btn{
+    margin-top: 5px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.form {
+    width: 450px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #c8c8c8;
+    border-radius: 5px;
+    gap: 10px;
+}
+
+.form div{
+    width: 100%;
+}
+
+.form div input, select{
+    width: 100%;
+}
+
+.add-product {
+    margin: 140px auto;
+    width: 450px;
+}
+
+.add-storage {
+    margin: 240px auto;
+    width: 450px;
+}
+
+.add-supplier {
+    margin: 140px auto;
+    width: 450px;
+}
+
+.edit-product {
+    margin: 120px auto;
+    width: 450px;
+}
+
+.login {
+    margin: 190px auto;
+    width: 350px;
+    gap: 25px;
+}
+
+.add-user {
+    margin: 190px auto;
+    width: 450px;
+}
+
+
+.btn-center {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.spinner-loading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+
